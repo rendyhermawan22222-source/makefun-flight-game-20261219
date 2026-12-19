@@ -1,4 +1,8 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// TIDELINE MEDEVAC — a bush-pilot medevac career over the Kestrel Archipelago.
+// Fourteen counted sorties thread three storm fronts between island strips,
+// with eighteen refits to earn and twenty feats to chase across the season.
+// The playable game lives in game/ as a static canvas-3D build, with
+// screenshots/ for the dossier handoff this entrypoint writes on run.
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
@@ -38,6 +42,7 @@ const caps: DossierCaps = {
   game_max_bytes: 50331648,
   game_path_max_bytes: 1000,
 };
+console.log("TIDELINE MEDEVAC — Kestrel Archipelago medevac career, dossier handoff starting");
 try {
   writeFileSync(
     join(out, 'dossier.json'),
